@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Julian MacKinnon</title>
+  <!-- Font Awesome CDN -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-k6RqeWeci5ZR/Lv4MR0sA0FfDOMP1pFzElDxMq5xJp0c9I9Ew28+ydwKDXkPcKGXWrGQ30icIDKTO0w9J+Xo9A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+
+  <!-- Link to external CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== HEADER SECTION ===== -->
+  <header>
+    <h1>Julian MacKinnon</h1>
+  <!--  <button id="theme-toggle">🌙 Dark Mode</button> -->
+  
+  </header>
+
+  <!-- ===== NAVIGATION MENU ===== -->
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- ===== MAIN CONTENT AREA ===== -->
+  <main>
+
+    <!-- ABOUT SECTION -->
+    <section id="about">
+      <img src="images/profile1.JPG" alt="Profile Photo" width="150" height="150">
+      <p>B.E. Candidate at The City College of New York | Mechanical Engineering. <br>
+        My research interests include manufacturing and simulation.</p>
+    </section>
+    <hr> <!-- Inserts horizontal line -->
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects">
+      <h2 >Projects</h2>
+
+
+      <div class="project">
+        <img src="images/hrv_preview.png" alt="3D view of airflow through a heat recovery ventilator, colored by temperature">
+        <div class="project-content">
+          <h3><a href="project4.html">Heat Recovery Ventilator CFD</a></h3>
+          <p>Airflow and heat transfer simulation of a rooftop HRV in OpenFOAM, with a 3D animation of a cold start.</p>
+        </div>
+      </div>
+
+        <div class="project">
+        <img src="images/AssemblyPhoto.PNG" alt="Wind Turbine Preview Image">
+        <div class="project-content">
+          <h3><a href="project3.html">Wind Turbine Design</a></h3>
+          <p>Ongoing team project with the GSOE Wind Design Team.</p>
+        </div>
+      </div>
+
+      <div class="project">
+        <img src="images/Blender_CUFF.png" alt="Exo-Suit Preview Image">
+        <div class="project-content">
+          <h3><a href="project1.html">Wearable Mobility Assist</a></h3>
+          <p>Ongoing team project with the BioWear Robotics Lab at City College.</p>
+        </div>
+      </div>
+    </section>
+    <hr> <!-- Inserts horizontal line -->
+
+    <!-- CONTACT SECTION -->
+    <section id="contact">
+  
+     <p>
+  Links: 
+  <a href="https://www.linkedin.com/in/julianmackinnon/" target="_blank">
+    <i class="fab fa-linkedin"></i> LinkedIn
+  </a> | 
+  <a href="https://github.com/julianmackinnon" target="_blank">
+    <i class="fab fa-github"></i> GitHub
+  </a>
+</p>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>© <span id="year"></span> Julian MacKinnon. All rights reserved.</p>
+  </footer>
+
+  <!-- Auto-update year in footer -->
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+
+
+  <!-- Dark Mode Toggle Script -->
+<!--  <script>
+    const toggleButton = document.getElementById('theme-toggle');
+    const currentTheme = localStorage.getItem('theme');
+
+    // Apply saved theme on load
+    if (currentTheme === 'dark') {
+      document.documentElement.classList.add('dark-mode');
+      toggleButton.textContent = '☀️ Light Mode';
+    }
+
+    toggleButton.addEventListener('click', () => {
+      document.documentElement.classList.toggle('dark-mode');
+
+      if (document.documentElement.classList.contains('dark-mode')) {
+        localStorage.setItem('theme', 'dark');
+        toggleButton.textContent = '☀️ Light Mode';
+      } else {
+        localStorage.setItem('theme', 'light');
+        toggleButton.textContent = '🌙 Dark Mode';
+      }
+    });
+  </script> -->
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
